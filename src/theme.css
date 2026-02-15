@@ -1,0 +1,12 @@
+/* src/theme.css */
+@theme {
+  --color-primary-yellow: #FFD700;
+  --color-primary-dark: #DAA520;
+  --color-primary-light: #FDB931;
+  --color-dark: #000000;
+  --color-dark-gray: #1A1A1A;
+  --color-dark-light: #333333;
+  
+  --font-family-poppins: 'Poppins', sans-serif;
+  --font-family-roboto: 'Roboto', sans-serif;
+}
